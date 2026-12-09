@@ -1,0 +1,15 @@
+[package]
+  cjc-version = "1.0.5"
+  name = "experiment2"
+  description = "Experiment 2: AI coding assistant and prompt engineering"
+  version = "1.0.0"
+  target-dir = ""
+  src-dir = ""
+  output-type = "executable"
+  compile-option = ""
+  override-compile-option = ""
+  link-option = ""
+  package-configuration = {}
+
+[dependencies]
+package experiment2

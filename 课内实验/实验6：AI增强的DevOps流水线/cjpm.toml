@@ -1,0 +1,15 @@
+[package]
+  cjc-version = "1.0.5"
+  name = "experiment6"
+  description = "Experiment 6: AI-enhanced DevOps pipeline"
+  version = "1.0.0"
+  target-dir = ""
+  src-dir = ""
+  output-type = "executable"
+  compile-option = ""
+  override-compile-option = ""
+  link-option = ""
+  package-configuration = {}
+
+[dependencies]
+package experiment6

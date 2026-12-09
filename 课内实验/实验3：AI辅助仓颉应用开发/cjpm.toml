@@ -1,0 +1,15 @@
+[package]
+  cjc-version = "1.0.5"
+  name = "experiment3"
+  description = "Experiment 3: AI-assisted Cangjie application development"
+  version = "1.0.0"
+  target-dir = ""
+  src-dir = ""
+  output-type = "executable"
+  compile-option = ""
+  override-compile-option = ""
+  link-option = ""
+  package-configuration = {}
+
+[dependencies]
+package experiment3
